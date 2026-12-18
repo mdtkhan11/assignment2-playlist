@@ -33,9 +33,9 @@ public class Artist {
     }
     public String toString(){
         if (debutYear != 0) {
-            System.out.println(name + " (" + genre + ", since" + debutYear + ")");
+            return name + " (" + genre + ", since" + debutYear + ")";
         }else {
-            System.out.println(name + " (" + genre + ")");
+            return name + " (" + genre + ")";
         }
     }
 }
