@@ -53,4 +53,17 @@ public class Song {
         }
         return  (double) likes / plays;
     }
+    public String duration(){
+        if (seconds == 0){
+            return "-:--";
+        }
+        int m;
+        int s;
+        m = seconds / 60;
+        s = seconds % 60;
+        return String.format("%d:%02d", m , s);
+    }
+    public String toString(){
+        return title + " " + artist.getName() + " duration: " + duration() + " plays: " + plays +" likes: " + likes;
+    }
 }
