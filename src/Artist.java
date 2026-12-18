@@ -31,4 +31,11 @@ public class Artist {
     public boolean isActivein(int year){
         return debutYear != 0 && year >=debutYear;
     }
+    public String toString(){
+        if (debutYear != 0) {
+            System.out.println(name + " (" + genre + ", since" + debutYear + ")");
+        }else {
+            System.out.println(name + " (" + genre + ")");
+        }
+    }
 }
