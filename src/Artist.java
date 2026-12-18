@@ -1,4 +1,34 @@
-package PACKAGE_NAME;
-
-public class Artisst {
+public class Artist {
+    String name;
+    String genre;
+    int debutYear;
+    public Artist(String name, String genre, int debutYear){
+        if( name == null || name.isBlank()){
+            this.name = "Unknown artist";
+        }else{
+            this.name = name;
+        }
+        if(genre == null || genre.isBlank()){
+            this.genre = "other";
+        }else{
+            this.genre = genre;
+        }
+        if (debutYear >= 1900 && debutYear <= 2026){
+            this.debutYear = debutYear;
+        }else {
+            this.debutYear = 0;
+        }
+    }
+    public  String getName(){
+        return name;
+    }
+    public String getGenre(){
+        return genre;
+    }
+    public int getDebutYear(){
+        return debutYear;
+    }
+    public boolean isActivein(int year){
+        return debutYear != 0 && year >=debutYear;
+    }
 }
