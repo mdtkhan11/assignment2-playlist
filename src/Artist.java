@@ -1,7 +1,7 @@
 public class Artist {
-    String name;
-    String genre;
-    int debutYear;
+    private final String name;
+    private final String genre;
+    private final int debutYear;
     public Artist(String name, String genre, int debutYear){
         if( name == null || name.isBlank()){
             this.name = "Unknown artist";
@@ -28,12 +28,13 @@ public class Artist {
     public int getDebutYear(){
         return debutYear;
     }
-    public boolean isActivein(int year){
+    public boolean isActiveIn(int year){
         return debutYear != 0 && year >=debutYear;
     }
+    @Override
     public String toString(){
         if (debutYear != 0) {
-            return name + " (" + genre + ", since" + debutYear + ")";
+            return name + " (" + genre + ", since " + debutYear + ")";
         }else {
             return name + " (" + genre + ")";
         }

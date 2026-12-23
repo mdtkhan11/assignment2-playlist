@@ -26,7 +26,7 @@ public class Main {
         playlist1.printReport();
         playlist2.printReport();
         System.out.println("Shared song plays: ");
-        System.out.println("Playlist 1: " + playlist1.get(0).getPlays());
+        System.out.println("Playlist 1: " + playlist1.get(1).getPlays());
         System.out.println("Playlist 2: " + playlist2.get(0).getPlays());
         playlist1.moveUp(2);
         Song removed = playlist2.remove(1);
@@ -34,8 +34,9 @@ public class Main {
         System.out.println("Most played: " + playlist1.mostPlayed());
         Song[] copy = playlist1.getSongs();
         copy[0] = null;
+        System.out.println("Invalid artist: " + invalidArtist);
+        System.out.println("Invalid song: " + invalidSong);
         System.out.println("Original playlist unchanged: " + (playlist1.get(0) != null));
     }
-
 }
 
